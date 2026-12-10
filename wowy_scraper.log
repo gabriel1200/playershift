@@ -508617,3 +508617,474 @@
 2026-12-09 07:56:46,857 - INFO - Started: 2026-12-09 07:29:04
 2026-12-09 07:56:46,857 - INFO - Finished: 2026-12-09 07:56:46
 2026-12-09 07:56:46,857 - INFO - Total duration: 0:27:42.258824
+2026-12-10 05:21:03,443 - INFO - Starting daily scrape at 2026-12-10 05:21:03
+2026-12-10 05:21:03,443 - INFO - Loading player index data...
+2026-12-10 05:21:05,072 - INFO - Data loaded successfully. Found 27764 regular season entries and 10989 playoff entries.
+2026-12-10 05:21:06,939 - INFO - Starting daily scrape for season 2027
+2026-12-10 05:21:06,940 - INFO - Processing 64 players for 2027 regular season
+2026-12-10 05:21:06,941 - INFO - Processing 201144 - 1610612738.0 for 2027 (1/64)
+2026-12-10 05:21:06,941 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 201144  2026-27
+2026-12-10 05:21:07,895 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 201144 across 2026-27
+2026-12-10 05:21:09,898 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 201144  2026-27
+2026-12-10 05:21:11,251 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 201144 across 2026-27
+2026-12-10 05:21:15,607 - INFO - Saved data for player 201144 to daily_data/2027/201144.csv
+2026-12-10 05:21:15,607 - INFO - Processing 202331 - 1610612738.0 for 2027 (2/64)
+2026-12-10 05:21:15,607 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 202331  2026-27
+2026-12-10 05:21:16,887 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 202331 across 2026-27
+2026-12-10 05:21:18,889 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 202331  2026-27
+2026-12-10 05:21:25,266 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 202331 across 2026-27
+2026-12-10 05:21:29,380 - INFO - Saved data for player 202331 to daily_data/2027/202331.csv
+2026-12-10 05:21:29,380 - INFO - Processing 203084 - 1610612759.0 for 2027 (3/64)
+2026-12-10 05:21:29,380 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 203084  2026-27
+2026-12-10 05:21:30,608 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 203084 across 2026-27
+2026-12-10 05:21:32,610 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 203084  2026-27
+2026-12-10 05:21:33,864 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 203084 across 2026-27
+2026-12-10 05:21:38,503 - INFO - Saved data for player 203084 to daily_data/2027/203084.csv
+2026-12-10 05:21:38,504 - INFO - Processing 203468 - 1610612737.0 for 2027 (4/64)
+2026-12-10 05:21:38,504 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 203468  2026-27
+2026-12-10 05:21:39,433 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 203468 across 2026-27
+2026-12-10 05:21:41,435 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 203468  2026-27
+2026-12-10 05:21:51,390 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 203468 across 2026-27
+2026-12-10 05:21:55,579 - INFO - Saved data for player 203468 to daily_data/2027/203468.csv
+2026-12-10 05:21:55,580 - INFO - Processing 203924 - 1610612763.0 for 2027 (5/64)
+2026-12-10 05:21:55,580 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 203924  2026-27
+2026-12-10 05:22:03,795 - WARNING - Request failed: 500 Server Error: Internal Server Error for url: https://api.pbpstats.com/get-wowy-stats/nba?0Exactly1OnFloor=203924&TeamId=1610612763&Season=2026-27&SeasonType=Regular+Season&Type=Player. Retrying in 2.82 seconds (attempt 1/3)
+2026-12-10 05:22:08,275 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 203924 across 2026-27
+2026-12-10 05:22:10,277 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 203924  2026-27
+2026-12-10 05:22:11,572 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 203924 across 2026-27
+2026-12-10 05:22:15,695 - INFO - Saved data for player 203924 to daily_data/2027/203924.csv
+2026-12-10 05:22:15,696 - INFO - Processing 1627827 - 1610612737.0 for 2027 (6/64)
+2026-12-10 05:22:15,696 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1627827  2026-27
+2026-12-10 05:22:16,547 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1627827 across 2026-27
+2026-12-10 05:22:18,549 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1627827  2026-27
+2026-12-10 05:22:37,216 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1627827 across 2026-27
+2026-12-10 05:22:41,529 - INFO - Saved data for player 1627827 to daily_data/2027/1627827.csv
+2026-12-10 05:22:41,529 - INFO - Processing 1628368 - 1610612759.0 for 2027 (7/64)
+2026-12-10 05:22:41,529 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1628368  2026-27
+2026-12-10 05:22:42,705 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1628368 across 2026-27
+2026-12-10 05:22:44,707 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1628368  2026-27
+2026-12-10 05:22:45,937 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1628368 across 2026-27
+2026-12-10 05:22:50,364 - INFO - Saved data for player 1628368 to daily_data/2027/1628368.csv
+2026-12-10 05:22:50,365 - INFO - Processing 1628369 - 1610612738.0 for 2027 (8/64)
+2026-12-10 05:22:50,365 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1628369  2026-27
+2026-12-10 05:22:51,575 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1628369 across 2026-27
+2026-12-10 05:22:53,577 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1628369  2026-27
+2026-12-10 05:22:55,066 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1628369 across 2026-27
+2026-12-10 05:22:59,345 - INFO - Saved data for player 1628369 to daily_data/2027/1628369.csv
+2026-12-10 05:22:59,346 - INFO - Processing 1628401 - 1610612738.0 for 2027 (9/64)
+2026-12-10 05:22:59,346 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1628401  2026-27
+2026-12-10 05:23:00,959 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1628401 across 2026-27
+2026-12-10 05:23:02,961 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1628401  2026-27
+2026-12-10 05:23:04,875 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1628401 across 2026-27
+2026-12-10 05:23:09,542 - INFO - Saved data for player 1628401 to daily_data/2027/1628401.csv
+2026-12-10 05:23:09,543 - INFO - Processing 1628436 - 1610612759.0 for 2027 (10/64)
+2026-12-10 05:23:09,543 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1628436  2026-27
+2026-12-10 05:23:10,756 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1628436 across 2026-27
+2026-12-10 05:23:12,759 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1628436  2026-27
+2026-12-10 05:23:14,884 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1628436 across 2026-27
+2026-12-10 05:23:19,349 - INFO - Saved data for player 1628436 to daily_data/2027/1628436.csv
+2026-12-10 05:23:19,349 - INFO - Progress: 10/64 players processed (15.6%)
+2026-12-10 05:23:19,349 - INFO - Processing 1629011 - 1610612738.0 for 2027 (11/64)
+2026-12-10 05:23:19,350 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1629011  2026-27
+2026-12-10 05:23:20,582 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1629011 across 2026-27
+2026-12-10 05:23:22,584 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1629011  2026-27
+2026-12-10 05:23:24,173 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1629011 across 2026-27
+2026-12-10 05:23:28,789 - INFO - Saved data for player 1629011 to daily_data/2027/1629011.csv
+2026-12-10 05:23:28,790 - INFO - Processing 1629111 - 1610612737.0 for 2027 (12/64)
+2026-12-10 05:23:28,790 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1629111  2026-27
+2026-12-10 05:23:29,846 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1629111 across 2026-27
+2026-12-10 05:23:31,848 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1629111  2026-27
+2026-12-10 05:23:33,945 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1629111 across 2026-27
+2026-12-10 05:23:38,550 - INFO - Saved data for player 1629111 to daily_data/2027/1629111.csv
+2026-12-10 05:23:38,551 - INFO - Processing 1629162 - 1610612759.0 for 2027 (13/64)
+2026-12-10 05:23:38,551 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1629162  2026-27
+2026-12-10 05:23:39,656 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1629162 across 2026-27
+2026-12-10 05:23:41,658 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1629162  2026-27
+2026-12-10 05:23:42,732 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1629162 across 2026-27
+2026-12-10 05:23:47,075 - INFO - Saved data for player 1629162 to daily_data/2027/1629162.csv
+2026-12-10 05:23:47,076 - INFO - Processing 1629638 - 1610612737.0 for 2027 (14/64)
+2026-12-10 05:23:47,076 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1629638  2026-27
+2026-12-10 05:23:48,151 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1629638 across 2026-27
+2026-12-10 05:23:50,154 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1629638  2026-27
+2026-12-10 05:23:51,144 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1629638 across 2026-27
+2026-12-10 05:23:55,404 - INFO - Saved data for player 1629638 to daily_data/2027/1629638.csv
+2026-12-10 05:23:55,405 - INFO - Processing 1629640 - 1610612759.0 for 2027 (15/64)
+2026-12-10 05:23:55,405 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1629640  2026-27
+2026-12-10 05:23:56,585 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1629640 across 2026-27
+2026-12-10 05:23:58,587 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1629640  2026-27
+2026-12-10 05:23:59,396 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1629640 across 2026-27
+2026-12-10 05:24:04,241 - INFO - Saved data for player 1629640 to daily_data/2027/1629640.csv
+2026-12-10 05:24:04,242 - INFO - Processing 1629652 - 1610612737.0 for 2027 (16/64)
+2026-12-10 05:24:04,242 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1629652  2026-27
+2026-12-10 05:24:05,132 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1629652 across 2026-27
+2026-12-10 05:24:07,135 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1629652  2026-27
+2026-12-10 05:24:08,363 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1629652 across 2026-27
+2026-12-10 05:24:13,363 - INFO - Saved data for player 1629652 to daily_data/2027/1629652.csv
+2026-12-10 05:24:13,364 - INFO - Processing 1629660 - 1610612763.0 for 2027 (17/64)
+2026-12-10 05:24:13,364 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1629660  2026-27
+2026-12-10 05:24:14,537 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1629660 across 2026-27
+2026-12-10 05:24:16,540 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1629660  2026-27
+2026-12-10 05:24:18,238 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1629660 across 2026-27
+2026-12-10 05:24:23,144 - INFO - Saved data for player 1629660 to daily_data/2027/1629660.csv
+2026-12-10 05:24:23,144 - INFO - Processing 1629674 - 1610612738.0 for 2027 (18/64)
+2026-12-10 05:24:23,144 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1629674  2026-27
+2026-12-10 05:24:24,436 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1629674 across 2026-27
+2026-12-10 05:24:26,438 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1629674  2026-27
+2026-12-10 05:24:27,745 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1629674 across 2026-27
+2026-12-10 05:24:31,974 - INFO - Saved data for player 1629674 to daily_data/2027/1629674.csv
+2026-12-10 05:24:31,974 - INFO - Processing 1630168 - 1610612737.0 for 2027 (19/64)
+2026-12-10 05:24:31,974 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630168  2026-27
+2026-12-10 05:24:33,119 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630168 across 2026-27
+2026-12-10 05:24:35,122 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630168  2026-27
+2026-12-10 05:24:36,559 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630168 across 2026-27
+2026-12-10 05:24:41,457 - INFO - Saved data for player 1630168 to daily_data/2027/1630168.csv
+2026-12-10 05:24:41,458 - INFO - Processing 1630170 - 1610612759.0 for 2027 (20/64)
+2026-12-10 05:24:41,458 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1630170  2026-27
+2026-12-10 05:24:42,678 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1630170 across 2026-27
+2026-12-10 05:24:44,679 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1630170  2026-27
+2026-12-10 05:24:46,090 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1630170 across 2026-27
+2026-12-10 05:24:50,631 - INFO - Saved data for player 1630170 to daily_data/2027/1630170.csv
+2026-12-10 05:24:50,632 - INFO - Progress: 20/64 players processed (31.2%)
+2026-12-10 05:24:50,632 - INFO - Processing 1630191 - 1610612763.0 for 2027 (21/64)
+2026-12-10 05:24:50,632 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1630191  2026-27
+2026-12-10 05:24:51,740 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1630191 across 2026-27
+2026-12-10 05:24:53,743 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1630191  2026-27
+2026-12-10 05:24:55,381 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1630191 across 2026-27
+2026-12-10 05:24:59,958 - INFO - Saved data for player 1630191 to daily_data/2027/1630191.csv
+2026-12-10 05:24:59,959 - INFO - Processing 1630202 - 1610612738.0 for 2027 (22/64)
+2026-12-10 05:24:59,959 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1630202  2026-27
+2026-12-10 05:25:11,466 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1630202 across 2026-27
+2026-12-10 05:25:13,469 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1630202  2026-27
+2026-12-10 05:25:15,853 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1630202 across 2026-27
+2026-12-10 05:25:20,600 - INFO - Saved data for player 1630202 to daily_data/2027/1630202.csv
+2026-12-10 05:25:20,601 - INFO - Processing 1630552 - 1610612737.0 for 2027 (23/64)
+2026-12-10 05:25:20,601 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630552  2026-27
+2026-12-10 05:25:22,046 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630552 across 2026-27
+2026-12-10 05:25:24,048 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630552  2026-27
+2026-12-10 05:25:25,479 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630552 across 2026-27
+2026-12-10 05:25:30,202 - INFO - Saved data for player 1630552 to daily_data/2027/1630552.csv
+2026-12-10 05:25:30,202 - INFO - Processing 1630557 - 1610612737.0 for 2027 (24/64)
+2026-12-10 05:25:30,203 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630557  2026-27
+2026-12-10 05:25:31,407 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630557 across 2026-27
+2026-12-10 05:25:33,409 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630557  2026-27
+2026-12-10 05:25:34,540 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630557 across 2026-27
+2026-12-10 05:25:38,662 - INFO - Saved data for player 1630557 to daily_data/2027/1630557.csv
+2026-12-10 05:25:38,662 - INFO - Processing 1630568 - 1610612738.0 for 2027 (25/64)
+2026-12-10 05:25:38,662 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1630568  2026-27
+2026-12-10 05:25:39,683 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1630568 across 2026-27
+2026-12-10 05:25:41,685 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1630568  2026-27
+2026-12-10 05:25:42,971 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1630568 across 2026-27
+2026-12-10 05:25:47,888 - INFO - Saved data for player 1630568 to daily_data/2027/1630568.csv
+2026-12-10 05:25:47,889 - INFO - Processing 1630573 - 1610612738.0 for 2027 (26/64)
+2026-12-10 05:25:47,889 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1630573  2026-27
+2026-12-10 05:25:48,961 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1630573 across 2026-27
+2026-12-10 05:25:50,964 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1630573  2026-27
+2026-12-10 05:26:17,202 - WARNING - Request failed: 500 Server Error: Internal Server Error for url: https://api.pbpstats.com/get-wowy-stats/nba?0Exactly0OnFloor=1630573&TeamId=1610612738&Season=2026-27&SeasonType=Regular+Season&Type=Player. Retrying in 2.38 seconds (attempt 1/3)
+2026-12-10 05:26:21,386 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1630573 across 2026-27
+2026-12-10 05:26:26,395 - INFO - Saved data for player 1630573 to daily_data/2027/1630573.csv
+2026-12-10 05:26:26,396 - INFO - Processing 1630577 - 1610612759.0 for 2027 (27/64)
+2026-12-10 05:26:26,396 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1630577  2026-27
+2026-12-10 05:26:28,190 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1630577 across 2026-27
+2026-12-10 05:26:30,192 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1630577  2026-27
+2026-12-10 05:26:31,477 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1630577 across 2026-27
+2026-12-10 05:26:35,701 - INFO - Saved data for player 1630577 to daily_data/2027/1630577.csv
+2026-12-10 05:26:35,702 - INFO - Processing 1630590 - 1610612763.0 for 2027 (28/64)
+2026-12-10 05:26:35,702 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1630590  2026-27
+2026-12-10 05:26:37,150 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1630590 across 2026-27
+2026-12-10 05:26:39,153 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1630590  2026-27
+2026-12-10 05:26:40,982 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1630590 across 2026-27
+2026-12-10 05:26:45,912 - INFO - Saved data for player 1630590 to daily_data/2027/1630590.csv
+2026-12-10 05:26:45,913 - INFO - Processing 1630598 - 1610612737.0 for 2027 (29/64)
+2026-12-10 05:26:45,913 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630598  2026-27
+2026-12-10 05:26:47,318 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630598 across 2026-27
+2026-12-10 05:26:49,320 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630598  2026-27
+2026-12-10 05:26:55,529 - WARNING - Request failed: 500 Server Error: Internal Server Error for url: https://api.pbpstats.com/get-wowy-stats/nba?0Exactly0OnFloor=1630598&TeamId=1610612737&Season=2026-27&SeasonType=Regular+Season&Type=Player. Retrying in 2.96 seconds (attempt 1/3)
+2026-12-10 05:26:59,776 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630598 across 2026-27
+2026-12-10 05:27:04,123 - INFO - Saved data for player 1630598 to daily_data/2027/1630598.csv
+2026-12-10 05:27:04,123 - INFO - Processing 1630700 - 1610612737.0 for 2027 (30/64)
+2026-12-10 05:27:04,123 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630700  2026-27
+2026-12-10 05:27:26,371 - WARNING - Request failed: 500 Server Error: Internal Server Error for url: https://api.pbpstats.com/get-wowy-stats/nba?0Exactly1OnFloor=1630700&TeamId=1610612737&Season=2026-27&SeasonType=Regular+Season&Type=Player. Retrying in 2.10 seconds (attempt 1/3)
+2026-12-10 05:27:29,451 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630700 across 2026-27
+2026-12-10 05:27:31,454 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630700  2026-27
+2026-12-10 05:27:32,608 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1630700 across 2026-27
+2026-12-10 05:27:37,113 - INFO - Saved data for player 1630700 to daily_data/2027/1630700.csv
+2026-12-10 05:27:37,113 - INFO - Progress: 30/64 players processed (46.9%)
+2026-12-10 05:27:37,114 - INFO - Processing 1631199 - 1610612738.0 for 2027 (31/64)
+2026-12-10 05:27:37,114 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1631199  2026-27
+2026-12-10 05:27:38,056 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1631199 across 2026-27
+2026-12-10 05:27:40,058 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1631199  2026-27
+2026-12-10 05:27:41,852 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1631199 across 2026-27
+2026-12-10 05:27:46,531 - INFO - Saved data for player 1631199 to daily_data/2027/1631199.csv
+2026-12-10 05:27:46,532 - INFO - Processing 1631200 - 1610612763.0 for 2027 (32/64)
+2026-12-10 05:27:46,532 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1631200  2026-27
+2026-12-10 05:27:47,788 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1631200 across 2026-27
+2026-12-10 05:27:49,790 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1631200  2026-27
+2026-12-10 05:27:52,107 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1631200 across 2026-27
+2026-12-10 05:27:56,281 - INFO - Saved data for player 1631200 to daily_data/2027/1631200.csv
+2026-12-10 05:27:56,282 - INFO - Processing 1631248 - 1610612738.0 for 2027 (33/64)
+2026-12-10 05:27:56,282 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1631248  2026-27
+2026-12-10 05:27:57,710 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1631248 across 2026-27
+2026-12-10 05:27:59,713 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1631248  2026-27
+2026-12-10 05:28:00,874 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1631248 across 2026-27
+2026-12-10 05:28:05,310 - INFO - Saved data for player 1631248 to daily_data/2027/1631248.csv
+2026-12-10 05:28:05,311 - INFO - Processing 1641705 - 1610612759.0 for 2027 (34/64)
+2026-12-10 05:28:05,311 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1641705  2026-27
+2026-12-10 05:28:06,610 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1641705 across 2026-27
+2026-12-10 05:28:08,612 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1641705  2026-27
+2026-12-10 05:28:09,693 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1641705 across 2026-27
+2026-12-10 05:28:14,275 - INFO - Saved data for player 1641705 to daily_data/2027/1641705.csv
+2026-12-10 05:28:14,275 - INFO - Processing 1641707 - 1610612763.0 for 2027 (35/64)
+2026-12-10 05:28:14,275 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1641707  2026-27
+2026-12-10 05:28:15,880 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1641707 across 2026-27
+2026-12-10 05:28:17,882 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1641707  2026-27
+2026-12-10 05:28:19,004 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1641707 across 2026-27
+2026-12-10 05:28:23,902 - INFO - Saved data for player 1641707 to daily_data/2027/1641707.csv
+2026-12-10 05:28:23,903 - INFO - Processing 1641713 - 1610612763.0 for 2027 (36/64)
+2026-12-10 05:28:23,903 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1641713  2026-27
+2026-12-10 05:28:24,826 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1641713 across 2026-27
+2026-12-10 05:28:26,828 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1641713  2026-27
+2026-12-10 05:28:28,383 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1641713 across 2026-27
+2026-12-10 05:28:32,730 - INFO - Saved data for player 1641713 to daily_data/2027/1641713.csv
+2026-12-10 05:28:32,730 - INFO - Processing 1641744 - 1610612763.0 for 2027 (37/64)
+2026-12-10 05:28:32,730 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1641744  2026-27
+2026-12-10 05:28:34,139 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1641744 across 2026-27
+2026-12-10 05:28:36,141 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1641744  2026-27
+2026-12-10 05:28:37,397 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1641744 across 2026-27
+2026-12-10 05:28:42,240 - INFO - Saved data for player 1641744 to daily_data/2027/1641744.csv
+2026-12-10 05:28:42,241 - INFO - Processing 1641759 - 1610612738.0 for 2027 (38/64)
+2026-12-10 05:28:42,241 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1641759  2026-27
+2026-12-10 05:28:43,505 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1641759 across 2026-27
+2026-12-10 05:28:45,507 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1641759  2026-27
+2026-12-10 05:28:47,821 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1641759 across 2026-27
+2026-12-10 05:28:51,863 - INFO - Saved data for player 1641759 to daily_data/2027/1641759.csv
+2026-12-10 05:28:51,863 - INFO - Processing 1641765 - 1610612763.0 for 2027 (39/64)
+2026-12-10 05:28:51,863 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1641765  2026-27
+2026-12-10 05:29:00,474 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1641765 across 2026-27
+2026-12-10 05:29:02,476 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1641765  2026-27
+2026-12-10 05:29:06,384 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1641765 across 2026-27
+2026-12-10 05:29:10,460 - INFO - Saved data for player 1641765 to daily_data/2027/1641765.csv
+2026-12-10 05:29:10,461 - INFO - Processing 1641775 - 1610612738.0 for 2027 (40/64)
+2026-12-10 05:29:10,461 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1641775  2026-27
+2026-12-10 05:29:11,917 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1641775 across 2026-27
+2026-12-10 05:29:13,919 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1641775  2026-27
+2026-12-10 05:29:16,136 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1641775 across 2026-27
+2026-12-10 05:29:20,552 - INFO - Saved data for player 1641775 to daily_data/2027/1641775.csv
+2026-12-10 05:29:20,552 - INFO - Progress: 40/64 players processed (62.5%)
+2026-12-10 05:29:20,552 - INFO - Processing 1642264 - 1610612759.0 for 2027 (41/64)
+2026-12-10 05:29:20,552 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1642264  2026-27
+2026-12-10 05:29:22,001 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1642264 across 2026-27
+2026-12-10 05:29:24,003 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1642264  2026-27
+2026-12-10 05:29:25,528 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1642264 across 2026-27
+2026-12-10 05:29:29,921 - INFO - Saved data for player 1642264 to daily_data/2027/1642264.csv
+2026-12-10 05:29:29,922 - INFO - Processing 1642269 - 1610612738.0 for 2027 (42/64)
+2026-12-10 05:29:29,922 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1642269  2026-27
+2026-12-10 05:29:30,771 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1642269 across 2026-27
+2026-12-10 05:29:32,773 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1642269  2026-27
+2026-12-10 05:29:34,544 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1642269 across 2026-27
+2026-12-10 05:29:39,168 - INFO - Saved data for player 1642269 to daily_data/2027/1642269.csv
+2026-12-10 05:29:39,168 - INFO - Processing 1642285 - 1610612763.0 for 2027 (43/64)
+2026-12-10 05:29:39,169 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642285  2026-27
+2026-12-10 05:29:41,006 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642285 across 2026-27
+2026-12-10 05:29:43,008 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642285  2026-27
+2026-12-10 05:29:44,391 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642285 across 2026-27
+2026-12-10 05:29:49,068 - INFO - Saved data for player 1642285 to daily_data/2027/1642285.csv
+2026-12-10 05:29:49,068 - INFO - Processing 1642357 - 1610612759.0 for 2027 (44/64)
+2026-12-10 05:29:49,068 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1642357  2026-27
+2026-12-10 05:29:49,873 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1642357 across 2026-27
+2026-12-10 05:29:51,875 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1642357  2026-27
+2026-12-10 05:29:54,083 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1642357 across 2026-27
+2026-12-10 05:29:58,591 - INFO - Saved data for player 1642357 to daily_data/2027/1642357.csv
+2026-12-10 05:29:58,591 - INFO - Processing 1642366 - 1610612763.0 for 2027 (45/64)
+2026-12-10 05:29:58,592 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642366  2026-27
+2026-12-10 05:29:59,809 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642366 across 2026-27
+2026-12-10 05:30:01,811 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642366  2026-27
+2026-12-10 05:30:04,543 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642366 across 2026-27
+2026-12-10 05:30:09,186 - INFO - Saved data for player 1642366 to daily_data/2027/1642366.csv
+2026-12-10 05:30:09,186 - INFO - Processing 1642377 - 1610612763.0 for 2027 (46/64)
+2026-12-10 05:30:09,186 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642377  2026-27
+2026-12-10 05:30:10,694 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642377 across 2026-27
+2026-12-10 05:30:12,695 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642377  2026-27
+2026-12-10 05:30:15,025 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642377 across 2026-27
+2026-12-10 05:30:19,767 - INFO - Saved data for player 1642377 to daily_data/2027/1642377.csv
+2026-12-10 05:30:19,768 - INFO - Processing 1642484 - 1610612737.0 for 2027 (47/64)
+2026-12-10 05:30:19,768 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1642484  2026-27
+2026-12-10 05:30:21,371 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1642484 across 2026-27
+2026-12-10 05:30:23,374 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1642484  2026-27
+2026-12-10 05:30:25,545 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1642484 across 2026-27
+2026-12-10 05:30:29,949 - INFO - Saved data for player 1642484 to daily_data/2027/1642484.csv
+2026-12-10 05:30:29,950 - INFO - Processing 1642844 - 1610612759.0 for 2027 (48/64)
+2026-12-10 05:30:29,950 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1642844  2026-27
+2026-12-10 05:30:31,240 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1642844 across 2026-27
+2026-12-10 05:30:33,242 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1642844  2026-27
+2026-12-10 05:30:35,238 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1642844 across 2026-27
+2026-12-10 05:30:39,699 - INFO - Saved data for player 1642844 to daily_data/2027/1642844.csv
+2026-12-10 05:30:39,699 - INFO - Processing 1642854 - 1610612737.0 for 2027 (49/64)
+2026-12-10 05:30:39,699 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1642854  2026-27
+2026-12-10 05:30:41,220 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1642854 across 2026-27
+2026-12-10 05:30:43,222 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1642854  2026-27
+2026-12-10 05:30:46,237 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1642854 across 2026-27
+2026-12-10 05:30:50,567 - INFO - Saved data for player 1642854 to daily_data/2027/1642854.csv
+2026-12-10 05:30:50,568 - INFO - Processing 1642864 - 1610612738.0 for 2027 (50/64)
+2026-12-10 05:30:50,568 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1642864  2026-27
+2026-12-10 05:30:52,618 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1642864 across 2026-27
+2026-12-10 05:30:54,620 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1642864  2026-27
+2026-12-10 05:30:58,282 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1642864 across 2026-27
+2026-12-10 05:31:02,302 - INFO - Saved data for player 1642864 to daily_data/2027/1642864.csv
+2026-12-10 05:31:02,303 - INFO - Progress: 50/64 players processed (78.1%)
+2026-12-10 05:31:02,303 - INFO - Processing 1642868 - 1610612759.0 for 2027 (51/64)
+2026-12-10 05:31:02,303 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1642868  2026-27
+2026-12-10 05:31:03,634 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1642868 across 2026-27
+2026-12-10 05:31:05,636 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1642868  2026-27
+2026-12-10 05:31:25,871 - WARNING - Request failed: 500 Server Error: Internal Server Error for url: https://api.pbpstats.com/get-wowy-stats/nba?0Exactly0OnFloor=1642868&TeamId=1610612759&Season=2026-27&SeasonType=Regular+Season&Type=Player. Retrying in 2.42 seconds (attempt 1/3)
+2026-12-10 05:31:29,502 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1642868 across 2026-27
+2026-12-10 05:31:33,601 - INFO - Saved data for player 1642868 to daily_data/2027/1642868.csv
+2026-12-10 05:31:33,602 - INFO - Processing 1642907 - 1610612763.0 for 2027 (52/64)
+2026-12-10 05:31:33,602 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642907  2026-27
+2026-12-10 05:31:39,110 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642907 across 2026-27
+2026-12-10 05:31:41,112 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642907  2026-27
+2026-12-10 05:31:44,222 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642907 across 2026-27
+2026-12-10 05:31:48,832 - INFO - Saved data for player 1642907 to daily_data/2027/1642907.csv
+2026-12-10 05:31:48,833 - INFO - Processing 1642914 - 1610612763.0 for 2027 (53/64)
+2026-12-10 05:31:48,833 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642914  2026-27
+2026-12-10 05:31:50,591 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642914 across 2026-27
+2026-12-10 05:31:52,594 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642914  2026-27
+2026-12-10 05:31:54,370 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642914 across 2026-27
+2026-12-10 05:31:58,925 - INFO - Saved data for player 1642914 to daily_data/2027/1642914.csv
+2026-12-10 05:31:58,926 - INFO - Processing 1642942 - 1610612763.0 for 2027 (54/64)
+2026-12-10 05:31:58,926 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642942  2026-27
+2026-12-10 05:31:59,838 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642942 across 2026-27
+2026-12-10 05:32:01,840 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642942  2026-27
+2026-12-10 05:32:12,103 - WARNING - Request failed: 500 Server Error: Internal Server Error for url: https://api.pbpstats.com/get-wowy-stats/nba?0Exactly0OnFloor=1642942&TeamId=1610612763&Season=2026-27&SeasonType=Regular+Season&Type=Player. Retrying in 2.54 seconds (attempt 1/3)
+2026-12-10 05:32:40,916 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1642942 across 2026-27
+2026-12-10 05:32:45,599 - INFO - Saved data for player 1642942 to daily_data/2027/1642942.csv
+2026-12-10 05:32:45,599 - INFO - Processing 1643133 - 1610612763.0 for 2027 (55/64)
+2026-12-10 05:32:45,599 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1643133  2026-27
+2026-12-10 05:32:46,336 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1643133 across 2026-27
+2026-12-10 05:32:48,338 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1643133  2026-27
+2026-12-10 05:32:49,702 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1643133 across 2026-27
+2026-12-10 05:32:54,020 - INFO - Saved data for player 1643133 to daily_data/2027/1643133.csv
+2026-12-10 05:32:54,021 - INFO - Processing 1643409 - 1610612763.0 for 2027 (56/64)
+2026-12-10 05:32:54,021 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1643409  2026-27
+2026-12-10 05:32:54,990 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1643409 across 2026-27
+2026-12-10 05:32:56,991 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1643409  2026-27
+2026-12-10 05:32:58,095 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1643409 across 2026-27
+2026-12-10 05:33:02,187 - INFO - Saved data for player 1643409 to daily_data/2027/1643409.csv
+2026-12-10 05:33:02,188 - INFO - Processing 1643412 - 1610612737.0 for 2027 (57/64)
+2026-12-10 05:33:02,188 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1643412  2026-27
+2026-12-10 05:33:03,682 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1643412 across 2026-27
+2026-12-10 05:33:05,684 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1643412  2026-27
+2026-12-10 05:33:07,119 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1643412 across 2026-27
+2026-12-10 05:33:11,474 - INFO - Saved data for player 1643412 to daily_data/2027/1643412.csv
+2026-12-10 05:33:11,475 - INFO - Processing 1643416 - 1610612738.0 for 2027 (58/64)
+2026-12-10 05:33:11,475 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1643416  2026-27
+2026-12-10 05:33:12,473 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1643416 across 2026-27
+2026-12-10 05:33:14,475 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1643416  2026-27
+2026-12-10 05:33:15,898 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612738, Player ID: 1643416 across 2026-27
+2026-12-10 05:33:20,806 - INFO - Saved data for player 1643416 to daily_data/2027/1643416.csv
+2026-12-10 05:33:20,807 - INFO - Processing 1643510 - 1610612763.0 for 2027 (59/64)
+2026-12-10 05:33:20,807 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1643510  2026-27
+2026-12-10 05:33:21,632 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1643510 across 2026-27
+2026-12-10 05:33:23,635 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1643510  2026-27
+2026-12-10 05:33:25,281 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1643510 across 2026-27
+2026-12-10 05:33:29,945 - INFO - Saved data for player 1643510 to daily_data/2027/1643510.csv
+2026-12-10 05:33:29,946 - INFO - Processing 1643542 - 1610612759.0 for 2027 (60/64)
+2026-12-10 05:33:29,946 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1643542  2026-27
+2026-12-10 05:33:30,958 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1643542 across 2026-27
+2026-12-10 05:33:32,960 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1643542  2026-27
+2026-12-10 05:33:34,277 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1643542 across 2026-27
+2026-12-10 05:33:39,123 - INFO - Saved data for player 1643542 to daily_data/2027/1643542.csv
+2026-12-10 05:33:39,123 - INFO - Progress: 60/64 players processed (93.8%)
+2026-12-10 05:33:39,124 - INFO - Processing 1643544 - 1610612737.0 for 2027 (61/64)
+2026-12-10 05:33:39,124 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1643544  2026-27
+2026-12-10 05:33:40,445 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1643544 across 2026-27
+2026-12-10 05:33:42,447 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1643544  2026-27
+2026-12-10 05:33:43,488 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612737, Player ID: 1643544 across 2026-27
+2026-12-10 05:33:47,642 - INFO - Saved data for player 1643544 to daily_data/2027/1643544.csv
+2026-12-10 05:33:47,643 - INFO - Processing 1643551 - 1610612759.0 for 2027 (62/64)
+2026-12-10 05:33:47,643 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1643551  2026-27
+2026-12-10 05:33:48,367 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1643551 across 2026-27
+2026-12-10 05:33:50,368 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1643551  2026-27
+2026-12-10 05:33:51,383 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1643551 across 2026-27
+2026-12-10 05:33:55,883 - INFO - Saved data for player 1643551 to daily_data/2027/1643551.csv
+2026-12-10 05:33:55,884 - INFO - Processing 1643576 - 1610612759.0 for 2027 (63/64)
+2026-12-10 05:33:55,884 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1643576  2026-27
+2026-12-10 05:34:09,111 - WARNING - Request failed: 500 Server Error: Internal Server Error for url: https://api.pbpstats.com/get-wowy-stats/nba?0Exactly1OnFloor=1643576&TeamId=1610612759&Season=2026-27&SeasonType=Regular+Season&Type=Player. Retrying in 2.54 seconds (attempt 1/3)
+2026-12-10 05:34:12,588 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1643576 across 2026-27
+2026-12-10 05:34:14,591 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1643576  2026-27
+2026-12-10 05:34:15,859 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612759, Player ID: 1643576 across 2026-27
+2026-12-10 05:34:20,328 - INFO - Saved data for player 1643576 to daily_data/2027/1643576.csv
+2026-12-10 05:34:20,329 - INFO - Processing 1643721 - 1610612763.0 for 2027 (64/64)
+2026-12-10 05:34:20,329 - INFO - Fetching ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1643721  2026-27
+2026-12-10 05:34:20,993 - INFO - Fetched ON Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1643721 across 2026-27
+2026-12-10 05:34:22,995 - INFO - Fetching OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1643721  2026-27
+2026-12-10 05:34:24,426 - INFO - Fetched OFF Regular Season WOWY stats for Team ID: 1610612763, Player ID: 1643721 across 2026-27
+2026-12-10 05:34:28,528 - INFO - Saved data for player 1643721 to daily_data/2027/1643721.csv
+2026-12-10 05:34:28,528 - INFO - Successfully processed 64/64 players. Copying files to main folder...
+2026-12-10 05:34:28,529 - INFO - Copied 1642864.csv to main data folder
+2026-12-10 05:34:28,529 - INFO - Copied 1642844.csv to main data folder
+2026-12-10 05:34:28,529 - INFO - Copied 1628369.csv to main data folder
+2026-12-10 05:34:28,530 - INFO - Copied 1643416.csv to main data folder
+2026-12-10 05:34:28,530 - INFO - Copied 1642868.csv to main data folder
+2026-12-10 05:34:28,530 - INFO - Copied 203924.csv to main data folder
+2026-12-10 05:34:28,530 - INFO - Copied 1629011.csv to main data folder
+2026-12-10 05:34:28,531 - INFO - Copied 1642914.csv to main data folder
+2026-12-10 05:34:28,531 - INFO - Copied 1643412.csv to main data folder
+2026-12-10 05:34:28,531 - INFO - Copied 203084.csv to main data folder
+2026-12-10 05:34:28,531 - INFO - Copied 1642285.csv to main data folder
+2026-12-10 05:34:28,532 - INFO - Copied 1631200.csv to main data folder
+2026-12-10 05:34:28,532 - INFO - Copied 1629162.csv to main data folder
+2026-12-10 05:34:28,532 - INFO - Copied 1630168.csv to main data folder
+2026-12-10 05:34:28,532 - INFO - Copied 1629638.csv to main data folder
+2026-12-10 05:34:28,533 - INFO - Copied 1641707.csv to main data folder
+2026-12-10 05:34:28,533 - INFO - Copied 1642357.csv to main data folder
+2026-12-10 05:34:28,533 - INFO - Copied 1643409.csv to main data folder
+2026-12-10 05:34:28,533 - INFO - Copied 1628436.csv to main data folder
+2026-12-10 05:34:28,534 - INFO - Copied 1642264.csv to main data folder
+2026-12-10 05:34:28,534 - INFO - Copied 1630598.csv to main data folder
+2026-12-10 05:34:28,534 - INFO - Copied 1641759.csv to main data folder
+2026-12-10 05:34:28,534 - INFO - Copied 1630202.csv to main data folder
+2026-12-10 05:34:28,535 - INFO - Copied 1643544.csv to main data folder
+2026-12-10 05:34:28,535 - INFO - Copied 1630590.csv to main data folder
+2026-12-10 05:34:28,535 - INFO - Copied 1629640.csv to main data folder
+2026-12-10 05:34:28,539 - INFO - Copied 1627827.csv to main data folder
+2026-12-10 05:34:28,542 - INFO - Copied 1630577.csv to main data folder
+2026-12-10 05:34:28,543 - INFO - Copied 1643721.csv to main data folder
+2026-12-10 05:34:28,543 - INFO - Copied 1641705.csv to main data folder
+2026-12-10 05:34:28,543 - INFO - Copied 1629660.csv to main data folder
+2026-12-10 05:34:28,543 - INFO - Copied 1628401.csv to main data folder
+2026-12-10 05:34:28,544 - INFO - Copied 1630700.csv to main data folder
+2026-12-10 05:34:28,544 - INFO - Copied 1643551.csv to main data folder
+2026-12-10 05:34:28,544 - INFO - Copied 1643542.csv to main data folder
+2026-12-10 05:34:28,545 - INFO - Copied 1643133.csv to main data folder
+2026-12-10 05:34:28,545 - INFO - Copied 1642854.csv to main data folder
+2026-12-10 05:34:28,545 - INFO - Copied 202331.csv to main data folder
+2026-12-10 05:34:28,545 - INFO - Copied 1631248.csv to main data folder
+2026-12-10 05:34:28,546 - INFO - Copied 201144.csv to main data folder
+2026-12-10 05:34:28,546 - INFO - Copied 1629652.csv to main data folder
+2026-12-10 05:34:28,546 - INFO - Copied 1630568.csv to main data folder
+2026-12-10 05:34:28,547 - INFO - Copied 1629111.csv to main data folder
+2026-12-10 05:34:28,547 - INFO - Copied 1643576.csv to main data folder
+2026-12-10 05:34:28,547 - INFO - Copied 1642942.csv to main data folder
+2026-12-10 05:34:28,547 - INFO - Copied 1641775.csv to main data folder
+2026-12-10 05:34:28,548 - INFO - Copied 203468.csv to main data folder
+2026-12-10 05:34:28,548 - INFO - Copied 1629674.csv to main data folder
+2026-12-10 05:34:28,548 - INFO - Copied 1643510.csv to main data folder
+2026-12-10 05:34:28,548 - INFO - Copied 1631199.csv to main data folder
+2026-12-10 05:34:28,549 - INFO - Copied 1642484.csv to main data folder
+2026-12-10 05:34:28,549 - INFO - Copied 1641765.csv to main data folder
+2026-12-10 05:34:28,549 - INFO - Copied 1641744.csv to main data folder
+2026-12-10 05:34:28,549 - INFO - Copied 1630557.csv to main data folder
+2026-12-10 05:34:28,550 - INFO - Copied 1642377.csv to main data folder
+2026-12-10 05:34:28,550 - INFO - Copied 1630573.csv to main data folder
+2026-12-10 05:34:28,550 - INFO - Copied 1642907.csv to main data folder
+2026-12-10 05:34:28,551 - INFO - Copied 1630170.csv to main data folder
+2026-12-10 05:34:28,551 - INFO - Copied 1642269.csv to main data folder
+2026-12-10 05:34:28,551 - INFO - Copied 1628368.csv to main data folder
+2026-12-10 05:34:28,552 - INFO - Copied 1630191.csv to main data folder
+2026-12-10 05:34:28,552 - INFO - Copied 1630552.csv to main data folder
+2026-12-10 05:34:28,552 - INFO - Copied 1642366.csv to main data folder
+2026-12-10 05:34:28,552 - INFO - Copied 1641713.csv to main data folder
+2026-12-10 05:34:28,553 - INFO - Daily scraping completed successfully
+2026-12-10 05:34:28,553 - INFO - Started: 2026-12-10 05:21:03
+2026-12-10 05:34:28,553 - INFO - Finished: 2026-12-10 05:34:28
+2026-12-10 05:34:28,553 - INFO - Total duration: 0:13:25.109493
